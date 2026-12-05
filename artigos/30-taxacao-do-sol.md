@@ -66,17 +66,19 @@ O que conta é a data do pedido de conexão à distribuidora, não a data da com
 
 ## Exemplo ilustrativo: quanto pesa na conta
 
-Suponha uma casa com sistema solar novo, de 2025, que manda **300 kWh por mês** para a rede e usa esses créditos à noite. Considere uma tarifa de **R$ 1,00 por kWh**, sendo **R$ 0,25** de Fio B.
+Suponha uma casa com sistema solar novo, de 2025, que consome **500 kWh por mês** e tem um sistema que gera os mesmos **500 kWh**. Considere uma tarifa de **R$ 1,00 por kWh**, sendo **R$ 0,25** de Fio B.
 
-| Ano (hipotético) | Parte do Fio B não compensada | Custo mensal do Fio B (300 kWh × R$ 0,25 × parte) | Desconto efetivo por kWh |
+A casa tem **60% de simultaneidade**: 300 kWh são usados na hora em que o sol gera, direto do telhado para os aparelhos. Os outros **200 kWh** vão para a rede e voltam à noite como crédito. Só esses 200 kWh pagam a parte do Fio B.
+
+| Ano (hipotético) | Parte do Fio B não compensada | Custo mensal do Fio B (200 kWh × R$ 0,25 × parte) | Economia sobre a conta de R$ 500 |
 |---|---|---|---|
-| Regra antiga | 0% | R$ 0 | R$ 1,00 |
-| 2026 | 60% | R$ 45 | R$ 0,85 |
-| 2028 | 90% | R$ 67,50 | R$ 0,775 |
+| Regra antiga | 0% | R$ 0 | R$ 500 (100%) |
+| 2026 | 60% | R$ 30 | R$ 470 (94%) |
+| 2028 | 90% | R$ 45 | R$ 455 (91%) |
 
 *Números hipotéticos, apenas para ilustrar o mecanismo; não representam projeto, produto ou oferta existente.*
 
-Nesse exemplo, o desconto por kWh cai de R$ 1,00 para cerca de R$ 0,78 em 2028. É uma redução relevante, mas o sistema continua abatendo a maior parte da tarifa. O impacto real muda bastante entre distribuidoras, porque o peso do Fio B na tarifa é diferente em cada uma.
+Nesse exemplo, a economia cai de 100% para cerca de 91% em 2028, sem contar o valor mínimo da conta e a iluminação pública, que continuam. Cada kWh que passa pela rede abate R$ 0,775 em vez de R$ 1,00, mas os 300 kWh usados na hora seguem valendo R$ 1,00 cheio. O impacto real muda bastante entre distribuidoras, porque o peso do Fio B na tarifa é diferente em cada uma.
 
 Esse custo incide só sobre a energia que foi para a rede e voltou como crédito. A que você usou na hora em que o sol gerava ficou fora da conta. É aí que os hábitos fazem diferença.
 
@@ -100,16 +102,16 @@ Ou seja: quanto maior a parte do seu consumo concentrada nas horas de sol, menor
 6. **Carro elétrico:** se você tem ou pretende ter, carregar durante o dia, em casa ou no trabalho, aproveita melhor a geração (veja [carro elétrico e a rede](/artigos/carro-eletrico-e-a-rede/)).
 7. **Chuveiro elétrico:** é um dos maiores consumos da casa e costuma ser usado à noite. Banhos no fim da tarde, ainda com sol, ou um aquecedor solar de água reduzem esse peso.
 
-Veja o efeito na casa do exemplo acima, em 2028, mudando só o horário de uso:
+Veja o efeito na mesma casa, em 2028, mudando só o horário de uso:
 
 | Situação (hipotética) | Energia usada na hora do sol | Energia que passa pela rede | Custo mensal do Fio B (90%) |
 |---|---|---|---|
-| Consumo concentrado à noite | 0 kWh | 300 kWh | R$ 67,50 |
-| Parte do consumo levada para o dia | 120 kWh | 180 kWh | R$ 40,50 |
+| Consumo concentrado à noite (30% de simultaneidade) | 150 kWh | 350 kWh | R$ 78,75 |
+| Hábitos ajustados (60% de simultaneidade) | 300 kWh | 200 kWh | R$ 45,00 |
 
 *Números hipotéticos, apenas para ilustrar o mecanismo; não representam projeto, produto ou oferta existente.*
 
-A geração e o consumo total são os mesmos. Só mudou o horário, e o custo do Fio B caiu 40%.
+A geração e o consumo total são os mesmos. Só mudou o horário, e o custo do Fio B caiu cerca de 43%.
 
 > Na regra nova, o melhor uso da energia solar é consumir enquanto ela é gerada. O crédito ainda vale, mas a energia usada na hora vale mais.
 
