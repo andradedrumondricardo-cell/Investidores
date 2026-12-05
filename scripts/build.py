@@ -61,13 +61,14 @@ ARTIGOS = {
     "27": {"seo": "Biogás e biometano: energia a partir de resíduos do agro", "publicado": "2026-11-27", "secao": "Tecnologia", "ilustracao": "lampada"},
     "28": {"seo": "Furto de energia e perdas: quanto custa na sua conta de luz", "publicado": "2026-12-01", "secao": "Conta de luz", "ilustracao": "torre"},
     "29": {"seo": "PPA corporativo: por que empresas compram energia do gerador", "publicado": "2026-12-05", "secao": "Mercado livre", "ilustracao": "mercado"},
+    "30": {"seo": "Taxação do sol existe? O que muda com o Fio B na energia solar", "publicado": "2026-12-05", "secao": "Solar", "ilustracao": "solar"},
 }
 
 # Composição da home. Seções sem artigos não aparecem.
-DESTAQUE = "29"
-ULTIMAS = ["28", "27", "26", "25"]
+DESTAQUE = "30"
+ULTIMAS = ["29", "28", "27", "26"]
 SECOES = [
-    {"id": "na-pratica", "titulo": "Na prática", "artigos": ["28", "26", "21", "20", "18", "16", "11", "02", "03", "01"],
+    {"id": "na-pratica", "titulo": "Na prática", "artigos": ["30", "28", "26", "21", "20", "18", "16", "11", "02", "03", "01"],
      "seo": "Guias práticos de energia: conta de luz, solar e mercado livre",
      "descricao": "Guias práticos para entender a conta de luz, a energia solar no telhado, o mercado livre e os contratos do setor elétrico."},
     {"id": "investidor", "titulo": "Investidor", "artigos": ["29", "23", "22", "17", "14", "15", "04", "05", "06", "08", "13"],
@@ -77,7 +78,7 @@ SECOES = [
      "seo": "Curiosidades e tecnologia em energia: solar flutuante, baterias",
      "descricao": "Curiosidades, tecnologia e glossário do setor de energia: usinas solares flutuantes, baterias, bandeiras tarifárias e mais."},
 ]
-EM_PAUTA = [("PPA corporativo", "29"), ("Furto de energia", "28"), ("Biometano", "27"), ("Conta de luz", "26"), ("Eólicas offshore", "25"), ("Carro elétrico", "24"), ("Térmicas", "23"), ("PLD", "22"), ("Solar em condomínios", "21"), ("Autoprodução", "20"), ("Hidrogênio verde", "19"), ("Solar sem telhado", "18"), ("Leilões de transmissão", "17"), ("Tarifa branca", "16"), ("SCP", "14"), ("Debêntures incentivadas", "15"), ("IA e data centers", "13"), ("Bandeiras tarifárias", "07"), ("Lei 14.300", "02"), ("Curtailment", "08"),
+EM_PAUTA = [("Taxação do sol", "30"), ("PPA corporativo", "29"), ("Furto de energia", "28"), ("Biometano", "27"), ("Conta de luz", "26"), ("Eólicas offshore", "25"), ("Carro elétrico", "24"), ("Térmicas", "23"), ("PLD", "22"), ("Solar em condomínios", "21"), ("Autoprodução", "20"), ("Hidrogênio verde", "19"), ("Solar sem telhado", "18"), ("Leilões de transmissão", "17"), ("Tarifa branca", "16"), ("SCP", "14"), ("Debêntures incentivadas", "15"), ("IA e data centers", "13"), ("Bandeiras tarifárias", "07"), ("Lei 14.300", "02"), ("Curtailment", "08"),
             ("Mercado livre", "11"), ("Baterias", "10")]
 
 CREDITOS = json.loads((ROOT / "imagens" / "creditos.json").read_text(encoding="utf-8"))
