@@ -7,6 +7,7 @@ Você já ouviu que "o governo taxou o sol" e que energia solar deixou de compen
 - A mudança atinge o **Fio B**, a parte da tarifa que paga a rede da distribuidora: postes, cabos, transformadores e manutenção.
 - Quem pediu a conexão do sistema até 6 de janeiro de 2023 continua com a regra antiga até 2045. Esses sistemas não foram afetados.
 - Para sistemas mais novos, uma fatia crescente do Fio B deixa de ser compensada: 60% em 2026, 75% em 2027 e 90% em 2028. Depois disso, a regra será definida pela ANEEL.
+- A energia gerada e consumida ao mesmo tempo, sem passar pela rede, **não paga Fio B**. Por isso, concentrar o consumo durante o dia reduz o efeito da mudança.
 - O desconto na conta fica menor, mas continua existindo. Se vale a pena depende da tarifa da sua distribuidora, do seu consumo e do custo do sistema.
 
 ## O pedágio que antes era perdoado
@@ -77,13 +78,47 @@ Suponha uma casa com sistema solar novo, de 2025, que manda **300 kWh por mês**
 
 Nesse exemplo, o desconto por kWh cai de R$ 1,00 para cerca de R$ 0,78 em 2028. É uma redução relevante, mas o sistema continua abatendo a maior parte da tarifa. O impacto real muda bastante entre distribuidoras, porque o peso do Fio B na tarifa é diferente em cada uma.
 
-Outro ponto: quanto mais energia você consome no próprio horário de sol, menos passa pela rede, e menos Fio B você paga.
+Esse custo incide só sobre a energia que foi para a rede e voltou como crédito. A que você usou na hora em que o sol gerava ficou fora da conta. É aí que os hábitos fazem diferença.
+
+## Consumir de dia: o jeito de pagar menos Fio B
+
+Pense de novo na horta. Se você come as verduras em casa, no mesmo dia em que colhe, não usa a estrada e não paga pedágio. Só paga pelo que leva ao mercado.
+
+Com a energia solar é igual. Quando o painel gera e a casa consome **ao mesmo tempo**, a energia vai direto do telhado para os aparelhos, sem passar pela rede da distribuidora. Ela não vira crédito e não paga Fio B. O setor chama isso de **autoconsumo instantâneo** ou **simultaneidade**.
+
+Já a energia que sobra ao meio-dia vai para a rede e volta à noite como crédito. É sobre essa parte que a cobrança do Fio B incide.
+
+Ou seja: quanto maior a parte do seu consumo concentrada nas horas de sol, menor o efeito da "taxação do sol" na sua conta.
+
+**Mudanças de hábito que ajudam:**
+
+1. **Máquina de lavar e secadora:** use no fim da manhã ou no começo da tarde, em vez de à noite. Muitas máquinas permitem programar o horário de início.
+2. **Lava-louças:** programe para rodar perto do meio-dia.
+3. **Ferro de passar e forno elétrico:** concentre o uso no período de sol, quando possível.
+4. **Bomba da piscina, aquecedores e filtros:** ajuste os temporizadores para funcionar durante o dia.
+5. **Ar-condicionado:** em dias quentes, ligar mais cedo, com sol forte, e deixar o ambiente já resfriado reduz o uso à noite.
+6. **Carro elétrico:** se você tem ou pretende ter, carregar durante o dia, em casa ou no trabalho, aproveita melhor a geração (veja [carro elétrico e a rede](/artigos/carro-eletrico-e-a-rede/)).
+7. **Chuveiro elétrico:** é um dos maiores consumos da casa e costuma ser usado à noite. Banhos no fim da tarde, ainda com sol, ou um aquecedor solar de água reduzem esse peso.
+
+Veja o efeito na casa do exemplo acima, em 2028, mudando só o horário de uso:
+
+| Situação (hipotética) | Energia usada na hora do sol | Energia que passa pela rede | Custo mensal do Fio B (90%) |
+|---|---|---|---|
+| Consumo concentrado à noite | 0 kWh | 300 kWh | R$ 67,50 |
+| Parte do consumo levada para o dia | 120 kWh | 180 kWh | R$ 40,50 |
+
+*Números hipotéticos, apenas para ilustrar o mecanismo; não representam projeto, produto ou oferta existente.*
+
+A geração e o consumo total são os mesmos. Só mudou o horário, e o custo do Fio B caiu 40%.
+
+> Na regra nova, o melhor uso da energia solar é consumir enquanto ela é gerada. O crédito ainda vale, mas a energia usada na hora vale mais.
+
 
 ## O que isso significa para você
 
 **Quem já tem energia solar:** confira a data do pedido de conexão. Se foi até 6 de janeiro de 2023, você continua na regra antiga até 2045. Ampliar o sistema pode fazer a parte nova cair na regra nova; pergunte à distribuidora antes.
 
-**Quem pensa em instalar:** peça simulações com a tarifa real da sua distribuidora, o Fio B da transição e o custo de disponibilidade. Desconfie de promessa de conta zerada. Consumir mais durante o dia, por exemplo programando aparelhos, aumenta o aproveitamento.
+**Quem pensa em instalar:** peça simulações com a tarifa real da sua distribuidora, o Fio B da transição e o custo de disponibilidade. Desconfie de promessa de conta zerada. Ao dimensionar o sistema, considere quanto do seu consumo acontece durante o dia: é a parte que não paga Fio B.
 
 **Condomínios e empresas:** a regra vale também para geração compartilhada e usinas remotas (veja [energia solar em condomínios](/artigos/energia-solar-em-condominios/) e [energia solar sem telhado](/artigos/novos-modelos-energia-solar/)). A conta precisa considerar o Fio B ano a ano.
 
@@ -107,6 +142,9 @@ Para sistemas com pedido de conexão a partir de 7 de janeiro de 2023, 60% do Fi
 
 ### Ainda vale a pena instalar energia solar?
 Depende da tarifa da sua distribuidora, do seu consumo, do horário em que você usa energia e do custo do sistema. O desconto ficou menor, mas continua existindo. Faça a conta com dados reais antes de decidir.
+
+### A energia que eu uso na hora em que o sol gera paga Fio B?
+Não. A energia gerada e consumida ao mesmo tempo vai direto do painel para os aparelhos, sem passar pela rede, e não paga Fio B. A cobrança incide só sobre a energia que vai para a rede e volta como crédito.
 
 ### Como sei em que regra o meu sistema está?
 Procure a data do pedido de acesso no processo de conexão com a distribuidora, ou pergunte diretamente a ela. A data do pedido é o que define a regra.
