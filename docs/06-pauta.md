@@ -23,6 +23,6 @@ Regras: seguir `docs/02-guia-editorial.md` e `docs/05-linha-editorial.md` (sem p
 - [x] Furto de energia e perdas: quanto custa para quem paga a conta — publicado em 2026-12-01 (`artigos/28-furto-de-energia-e-perdas.md`)
 - [x] PPA corporativo: por que grandes empresas compram energia renovável direto do gerador — publicado em 2026-12-05 (`artigos/29-ppa-corporativo.md`)
 - [x] Edição extra: Taxação do sol existe? O que muda de verdade na conta de quem tem energia solar — publicado em 2026-12-05 (`artigos/30-taxacao-do-sol.md`), a pedido do dono, fora da ordem da pauta
-- [ ] Armazenamento por usinas reversíveis: a "bateria" hidráulica
+- [x] Armazenamento por usinas reversíveis: a "bateria" hidráulica — publicado em 2026-12-08 (`artigos/31-usinas-reversiveis.md`)
 - [ ] Abertura do mercado livre para residências: o que muda para o consumidor
 
