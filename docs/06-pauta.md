@@ -24,5 +24,5 @@ Regras: seguir `docs/02-guia-editorial.md` e `docs/05-linha-editorial.md` (sem p
 - [x] PPA corporativo: por que grandes empresas compram energia renovável direto do gerador — publicado em 2026-12-05 (`artigos/29-ppa-corporativo.md`)
 - [x] Edição extra: Taxação do sol existe? O que muda de verdade na conta de quem tem energia solar — publicado em 2026-12-05 (`artigos/30-taxacao-do-sol.md`), a pedido do dono, fora da ordem da pauta
 - [x] Armazenamento por usinas reversíveis: a "bateria" hidráulica — publicado em 2026-12-08 (`artigos/31-usinas-reversiveis.md`)
-- [ ] Abertura do mercado livre para residências: o que muda para o consumidor
+- [x] Abertura do mercado livre para residências: o que muda para o consumidor — publicado em 2026-12-11 (`artigos/32-mercado-livre-para-residencias.md`)
 
