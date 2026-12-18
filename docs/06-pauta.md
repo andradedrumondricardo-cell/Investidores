@@ -26,7 +26,7 @@ Regras: seguir `docs/02-guia-editorial.md` e `docs/05-linha-editorial.md` (sem p
 - [x] Armazenamento por usinas reversíveis: a "bateria" hidráulica — publicado em 2026-12-08 (`artigos/31-usinas-reversiveis.md`)
 - [x] Abertura do mercado livre para residências: o que muda para o consumidor — publicado em 2026-12-11 (`artigos/32-mercado-livre-para-residencias.md`)
 - [x] Tarifa social de energia: quem tem direito à conta grátis até 80 kWh e como pedir — tema novo proposto pela rotina (pauta esgotada); publicado em 2026-12-15 (`artigos/33-tarifa-social-de-energia.md`)
-- [ ] Data centers e a fila de conexão: por que falta "tomada" na rede
+- [x] Data centers e a fila de conexão: por que falta "tomada" na rede — publicado em 2026-12-18 (`artigos/34-fila-de-conexao-na-rede.md`)
 - [ ] Juros altos, energia em alta: por que tantos investidores apostam no setor elétrico — ângulo jornalístico (o que o mercado faz e por quê, com dados públicos da ANBIMA, ANEEL e CVM); sem recomendação, sem "boa opção", sem comparação favorável com CDI/renda fixa; contraponto e riscos obrigatórios; ZeroInvest só no rodapé
 - [ ] Linhas de transmissão: quem paga e como o custo chega à conta de luz
 - [ ] Energia solar com bateria em casa: quando faz sentido
