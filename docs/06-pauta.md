@@ -26,3 +26,7 @@ Regras: seguir `docs/02-guia-editorial.md` e `docs/05-linha-editorial.md` (sem p
 - [x] Armazenamento por usinas reversíveis: a "bateria" hidráulica — publicado em 2026-12-08 (`artigos/31-usinas-reversiveis.md`)
 - [x] Abertura do mercado livre para residências: o que muda para o consumidor — publicado em 2026-12-11 (`artigos/32-mercado-livre-para-residencias.md`)
 - [x] Tarifa social de energia: quem tem direito à conta grátis até 80 kWh e como pedir — tema novo proposto pela rotina (pauta esgotada); publicado em 2026-12-15 (`artigos/33-tarifa-social-de-energia.md`)
+- [ ] Data centers e a fila de conexão: por que falta "tomada" na rede
+- [ ] Linhas de transmissão: quem paga e como o custo chega à conta de luz
+- [ ] Energia solar com bateria em casa: quando faz sentido
+- [ ] Leilões de energia nova: como o governo contrata usinas
