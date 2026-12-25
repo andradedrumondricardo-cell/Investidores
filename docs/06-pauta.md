@@ -28,6 +28,6 @@ Regras: seguir `docs/02-guia-editorial.md` e `docs/05-linha-editorial.md` (sem p
 - [x] Tarifa social de energia: quem tem direito à conta grátis até 80 kWh e como pedir — tema novo proposto pela rotina (pauta esgotada); publicado em 2026-12-15 (`artigos/33-tarifa-social-de-energia.md`)
 - [x] Data centers e a fila de conexão: por que falta "tomada" na rede — publicado em 2026-12-18 (`artigos/34-fila-de-conexao-na-rede.md`)
 - [x] Juros altos, energia em alta: por que tantos investidores apostam no setor elétrico — ângulo jornalístico (o que o mercado faz e por quê, com dados públicos da ANBIMA, ANEEL e CVM); sem recomendação, sem "boa opção", sem comparação favorável com CDI/renda fixa; contraponto e riscos obrigatórios; ZeroInvest só no rodapé — publicado em 2026-12-22 (`artigos/35-juros-altos-e-energia.md`)
-- [ ] Linhas de transmissão: quem paga e como o custo chega à conta de luz
+- [x] Linhas de transmissão: quem paga e como o custo chega à conta de luz — publicado em 2026-12-25 (`artigos/36-quem-paga-a-transmissao.md`)
 - [ ] Energia solar com bateria em casa: quando faz sentido
 - [ ] Leilões de energia nova: como o governo contrata usinas
