@@ -69,23 +69,24 @@ ARTIGOS = {
     "35": {"seo": "Juros altos e energia: por que investidores apostam no setor", "publicado": "2026-12-22", "secao": "Investidor", "ilustracao": "grafico"},
     "36": {"seo": "Transmissão de energia: quem paga e como chega à conta de luz", "publicado": "2026-12-25", "secao": "Rede", "ilustracao": "torre", "foto": "linhas-transmissao", "alt": "Torres e linhas de transmissão de energia"},
     "37": {"seo": "Energia solar com bateria em casa: quando faz sentido", "publicado": "2026-12-29", "secao": "Solar", "ilustracao": "bateria"},
+    "38": {"seo": "Leilões de energia nova: como o governo contrata usinas", "publicado": "2027-01-01", "secao": "Mercado", "ilustracao": "grafico"},
 }
 
 # Composição da home. Seções sem artigos não aparecem.
-DESTAQUE = "37"
-ULTIMAS = ["36", "35", "34", "33"]
+DESTAQUE = "38"
+ULTIMAS = ["37", "36", "35", "34"]
 SECOES = [
     {"id": "na-pratica", "titulo": "Na prática", "artigos": ["37", "36", "33", "32", "30", "28", "26", "21", "20", "18", "16", "11", "02", "03", "01"],
      "seo": "Guias práticos de energia: conta de luz, solar e mercado livre",
      "descricao": "Guias práticos para entender a conta de luz, a energia solar no telhado, o mercado livre e os contratos do setor elétrico."},
-    {"id": "investidor", "titulo": "Investidor", "artigos": ["35", "34", "29", "23", "22", "17", "14", "15", "04", "05", "06", "08", "13"],
+    {"id": "investidor", "titulo": "Investidor", "artigos": ["38", "35", "34", "29", "23", "22", "17", "14", "15", "04", "05", "06", "08", "13"],
      "seo": "Energia para investidores: análises do setor elétrico",
      "descricao": "Análises sobre energia como classe de ativo: como os projetos geram caixa, como o retorno se forma e quais riscos pesam."},
     {"id": "variedades", "titulo": "Variedades", "artigos": ["31", "27", "25", "24", "19", "09", "12", "10", "07"],
      "seo": "Curiosidades e tecnologia em energia: solar flutuante, baterias",
      "descricao": "Curiosidades, tecnologia e glossário do setor de energia: usinas solares flutuantes, baterias, bandeiras tarifárias e mais."},
 ]
-EM_PAUTA = [("Bateria em casa", "37"), ("Transmissão na conta", "36"), ("Juros e energia", "35"), ("Fila de conexão", "34"), ("Tarifa social", "33"), ("Mercado livre residencial", "32"), ("Usinas reversíveis", "31"), ("Taxação do sol", "30"), ("PPA corporativo", "29"), ("Furto de energia", "28"), ("Biometano", "27"), ("Conta de luz", "26"), ("Eólicas offshore", "25"), ("Carro elétrico", "24"), ("Térmicas", "23"), ("PLD", "22"), ("Solar em condomínios", "21"), ("Autoprodução", "20"), ("Hidrogênio verde", "19"), ("Solar sem telhado", "18"), ("Leilões de transmissão", "17"), ("Tarifa branca", "16"), ("SCP", "14"), ("Debêntures incentivadas", "15"), ("IA e data centers", "13"), ("Bandeiras tarifárias", "07"), ("Lei 14.300", "02"), ("Curtailment", "08"),
+EM_PAUTA = [("Leilões de energia", "38"), ("Bateria em casa", "37"), ("Transmissão na conta", "36"), ("Juros e energia", "35"), ("Fila de conexão", "34"), ("Tarifa social", "33"), ("Mercado livre residencial", "32"), ("Usinas reversíveis", "31"), ("Taxação do sol", "30"), ("PPA corporativo", "29"), ("Furto de energia", "28"), ("Biometano", "27"), ("Conta de luz", "26"), ("Eólicas offshore", "25"), ("Carro elétrico", "24"), ("Térmicas", "23"), ("PLD", "22"), ("Solar em condomínios", "21"), ("Autoprodução", "20"), ("Hidrogênio verde", "19"), ("Solar sem telhado", "18"), ("Leilões de transmissão", "17"), ("Tarifa branca", "16"), ("SCP", "14"), ("Debêntures incentivadas", "15"), ("IA e data centers", "13"), ("Bandeiras tarifárias", "07"), ("Lei 14.300", "02"), ("Curtailment", "08"),
             ("Mercado livre", "11"), ("Baterias", "10")]
 
 CREDITOS = json.loads((ROOT / "imagens" / "creditos.json").read_text(encoding="utf-8"))

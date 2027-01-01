@@ -30,4 +30,4 @@ Regras: seguir `docs/02-guia-editorial.md` e `docs/05-linha-editorial.md` (sem p
 - [x] Juros altos, energia em alta: por que tantos investidores apostam no setor elétrico — ângulo jornalístico (o que o mercado faz e por quê, com dados públicos da ANBIMA, ANEEL e CVM); sem recomendação, sem "boa opção", sem comparação favorável com CDI/renda fixa; contraponto e riscos obrigatórios; ZeroInvest só no rodapé — publicado em 2026-12-22 (`artigos/35-juros-altos-e-energia.md`)
 - [x] Linhas de transmissão: quem paga e como o custo chega à conta de luz — publicado em 2026-12-25 (`artigos/36-quem-paga-a-transmissao.md`)
 - [x] Energia solar com bateria em casa: quando faz sentido — publicado em 2026-12-29 (`artigos/37-solar-com-bateria-em-casa.md`)
-- [ ] Leilões de energia nova: como o governo contrata usinas
+- [x] Leilões de energia nova: como o governo contrata usinas — publicado em 2027-01-01 (`artigos/38-leiloes-de-energia-nova.md`)
